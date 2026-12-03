@@ -4,20 +4,31 @@
 
 ## 配方列表
 
-| 编号 | 文件 | 风格 | 建议色温 (K) |
-|------|------|------|--------------|
-| 01 | `PICCON01.NCP` | 富士 Classic Chrome | 5200 |
-| 02 | `PICCON02.NCP` | 富士 Eterna（电影感） | 4600 |
-| 03 | `PICCON03.NCP` | 富士 Instax 拍立得 | 5500 |
-| 04 | `PICCON04.NCP` | 富士 Acros 黑白 | 5600 |
-| 05 | `PICCON05.NCP` | 日系清新 | 5800 |
-| 06 | `PICCON06.NCP` | 街头摄影 | 5000 |
-| 07 | `PICCON07.NCP` | 柯达 Portra 400 | 5400 |
-| 08 | `PICCON08.NCP` | 宝丽来 600 | 6000 |
-| 09 | `PICCON09.NCP` | 理光正片 | 5500 |
-| 10 | `PICCON10.NCP` | 理光负片 | 5200 |
-| 11 | `PICCON11.NCP` | 理光黑白 | 5000 |
-| 12 | `PICCON12.NCP` | LOMO 紫调 | 6500 |
+| 编号 | 文件 | 风格 | 效果图 | 建议色温 (K) |
+|------|------|------|--------|--------------|
+| 01 | `PICCON01.NCP` | CineStill 800T（钨光夜景电影感） | ![](previews/PICCON01.jpg) | 3800 |
+| 02 | `PICCON02.NCP` | 富士 Acros 黑白 | ![](previews/PICCON02.jpg) | 5600 |
+| 03 | `PICCON03.NCP` | 富士 Classic Chrome | ![](previews/PICCON03.jpg) | 5200 |
+| 04 | `PICCON04.NCP` | 富士 Eterna（电影感） | ![](previews/PICCON04.jpg) | 4600 |
+| 05 | `PICCON05.NCP` | 富士 Instax 拍立得 | ![](previews/PICCON05.jpg) | 5500 |
+| 06 | `PICCON06.NCP` | 富士 Pro 400H（粉彩清新） | ![](previews/PICCON06.jpg) | 5600 |
+| 07 | `PICCON07.NCP` | 富士 Superia 400 | ![](previews/PICCON07.jpg) | 5200 |
+| 08 | `PICCON08.NCP` | 富士 Velvia 50（风光高饱和） | ![](previews/PICCON08.jpg) | 5200 |
+| 09 | `PICCON09.NCP` | Ilford HP5（报道黑白） | ![](previews/PICCON09.jpg) | 5000 |
+| 10 | `PICCON10.NCP` | 日系清新 | ![](previews/PICCON10.jpg) | 5800 |
+| 11 | `PICCON11.NCP` | Kodachrome 64 | ![](previews/PICCON11.jpg) | 5500 |
+| 12 | `PICCON12.NCP` | 柯达 Ektar 100 | ![](previews/PICCON12.jpg) | 5500 |
+| 13 | `PICCON13.NCP` | 柯达 Gold 200（复古暖黄） | ![](previews/PICCON13.jpg) | 4800 |
+| 14 | `PICCON14.NCP` | 柯达 Portra 400 | ![](previews/PICCON14.jpg) | 5400 |
+| 15 | `PICCON15.NCP` | LOMO 紫调 | ![](previews/PICCON15.jpg) | 6500 |
+| 16 | `PICCON16.NCP` | 宝丽来 600 | ![](previews/PICCON16.jpg) | 6000 |
+| 17 | `PICCON17.NCP` | 理光黑白（高对比） | ![](previews/PICCON17.jpg) | 5000 |
+| 18 | `PICCON18.NCP` | 理光负片 | ![](previews/PICCON18.jpg) | 5200 |
+| 19 | `PICCON19.NCP` | 理光正片 | ![](previews/PICCON19.jpg) | 5500 |
+| 20 | `PICCON20.NCP` | 街头摄影 | ![](previews/PICCON20.jpg) | 5000 |
+| 21 | `PICCON21.NCP` | 跨洗风格（X-Pro） | ![](previews/PICCON21.jpg) | 5200 |
+
+每个配方的效果图（样片按最终参数渲染）在 [`previews/`](previews/) 目录。
 
 > 色温值为相机自定义白平衡（选择色温）的起始参考，请根据现场光线和个人口味微调。
 >

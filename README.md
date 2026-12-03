@@ -4,20 +4,31 @@ A collection of custom Nikon Picture Controls (.NCP) inspired by classic film si
 
 ## Profiles
 
-| # | File | Style | Suggested WB (K) |
-|---|------|-------|------------------|
-| 01 | `PICCON01.NCP` | Fuji Classic Chrome | 5200 |
-| 02 | `PICCON02.NCP` | Fuji Eterna (cinematic) | 4600 |
-| 03 | `PICCON03.NCP` | Fuji Instax | 5500 |
-| 04 | `PICCON04.NCP` | Fuji Acros (B&W) | 5600 |
-| 05 | `PICCON05.NCP` | Japanese fresh / airy style | 5800 |
-| 06 | `PICCON06.NCP` | Street photography | 5000 |
-| 07 | `PICCON07.NCP` | Kodak Portra 400 | 5400 |
-| 08 | `PICCON08.NCP` | Polaroid 600 | 6000 |
-| 09 | `PICCON09.NCP` | Ricoh Positive Film | 5500 |
-| 10 | `PICCON10.NCP` | Ricoh Negative Film | 5200 |
-| 11 | `PICCON11.NCP` | Ricoh Monochrome | 5000 |
-| 12 | `PICCON12.NCP` | Lomo Purple | 6500 |
+| # | File | Style | Preview | Suggested WB (K) |
+|---|------|-------|---------|------------------|
+| 01 | `PICCON01.NCP` | CineStill 800T (tungsten / night) | ![](previews/PICCON01.jpg) | 3800 |
+| 02 | `PICCON02.NCP` | Fuji Acros (B&W) | ![](previews/PICCON02.jpg) | 5600 |
+| 03 | `PICCON03.NCP` | Fuji Classic Chrome | ![](previews/PICCON03.jpg) | 5200 |
+| 04 | `PICCON04.NCP` | Fuji Eterna (cinematic) | ![](previews/PICCON04.jpg) | 4600 |
+| 05 | `PICCON05.NCP` | Fuji Instax | ![](previews/PICCON05.jpg) | 5500 |
+| 06 | `PICCON06.NCP` | Fuji Pro 400H (pastel / airy) | ![](previews/PICCON06.jpg) | 5600 |
+| 07 | `PICCON07.NCP` | Fuji Superia 400 | ![](previews/PICCON07.jpg) | 5200 |
+| 08 | `PICCON08.NCP` | Fuji Velvia 50 (landscape) | ![](previews/PICCON08.jpg) | 5200 |
+| 09 | `PICCON09.NCP` | Ilford HP5 (reportage B&W) | ![](previews/PICCON09.jpg) | 5000 |
+| 10 | `PICCON10.NCP` | Japanese fresh / airy style | ![](previews/PICCON10.jpg) | 5800 |
+| 11 | `PICCON11.NCP` | Kodachrome 64 | ![](previews/PICCON11.jpg) | 5500 |
+| 12 | `PICCON12.NCP` | Kodak Ektar 100 | ![](previews/PICCON12.jpg) | 5500 |
+| 13 | `PICCON13.NCP` | Kodak Gold 200 (retro warm) | ![](previews/PICCON13.jpg) | 4800 |
+| 14 | `PICCON14.NCP` | Kodak Portra 400 | ![](previews/PICCON14.jpg) | 5400 |
+| 15 | `PICCON15.NCP` | Lomo Purple | ![](previews/PICCON15.jpg) | 6500 |
+| 16 | `PICCON16.NCP` | Polaroid 600 | ![](previews/PICCON16.jpg) | 6000 |
+| 17 | `PICCON17.NCP` | Ricoh Monochrome (HC) | ![](previews/PICCON17.jpg) | 5000 |
+| 18 | `PICCON18.NCP` | Ricoh Negative Film | ![](previews/PICCON18.jpg) | 5200 |
+| 19 | `PICCON19.NCP` | Ricoh Positive Film | ![](previews/PICCON19.jpg) | 5500 |
+| 20 | `PICCON20.NCP` | Street photography | ![](previews/PICCON20.jpg) | 5000 |
+| 21 | `PICCON21.NCP` | Cross process (X-Pro look) | ![](previews/PICCON21.jpg) | 5200 |
+
+Preview renders of every profile (source photo processed with each recipe's final parameters) are in [`previews/`](previews/).
 
 > The WB values are starting points for the camera's custom color-temperature white balance; fine-tune to taste and lighting.
 >
