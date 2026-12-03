@@ -4,6 +4,10 @@ A collection of custom Nikon Picture Controls (.NCP) inspired by classic film si
 
 ## Profiles
 
+**Original (unprocessed) reference photo** — compare with the preview renders in the table below:
+
+![Original](previews/source.jpg)
+
 | # | File | Style | Preview | Suggested WB (K) |
 |---|------|-------|---------|------------------|
 | 01 | `PICCON01.NCP` | CineStill 800T (tungsten / night) | ![](previews/PICCON01.jpg) | 3800 |
