@@ -20,6 +20,8 @@ A collection of custom Nikon Picture Controls (.NCP) inspired by classic film si
 | 12 | `PICCON12.NCP` | Lomo Purple | 6500 |
 
 > The WB values are starting points for the camera's custom color-temperature white balance; fine-tune to taste and lighting.
+>
+> **Use base ISO (100–400).** These profiles assume the sensor's full dynamic range; at higher ISO the tone curves will clip highlights and lift noise first.
 
 > Note: Nikon cameras only recognize files named `PICCONnn.NCP` in the `NIKON/CUSTOMPC` folder.
 
