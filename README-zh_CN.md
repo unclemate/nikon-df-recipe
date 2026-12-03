@@ -6,18 +6,20 @@
 
 | 编号 | 文件 | 风格 |
 |------|------|------|
-| 01 | `FUJI_CLASSICCHROME_01.NCP` | 富士 Classic Chrome |
-| 02 | `FUJI_ETERNA_02.NCP` | 富士 Eterna（电影感） |
-| 03 | `FUJI_INSTAX_03.NCP` | 富士 Instax 拍立得 |
-| 04 | `FUJI_ACROS_04.NCP` | 富士 Acros 黑白 |
-| 05 | `JPFRESH_05.NCP` | 日系清新 |
-| 06 | `STREET_06.NCP` | 街头摄影 |
-| 07 | `KODAK_PORTRA400_07.NCP` | 柯达 Portra 400 |
-| 08 | `POLAROID600_08.NCP` | 宝丽来 600 |
-| 09 | `RICOH_POSITIVE_09.NCP` | 理光正片 |
-| 10 | `RICOH_NEGATIVE_10.NCP` | 理光负片 |
-| 11 | `RICOH_MONOHC_11.NCP` | 理光黑白 |
-| 12 | `LOMO_PURPLE_12.NCP` | LOMO 紫调 |
+| 01 | `PICCON01.NCP` | 富士 Classic Chrome |
+| 02 | `PICCON02.NCP` | 富士 Eterna（电影感） |
+| 03 | `PICCON03.NCP` | 富士 Instax 拍立得 |
+| 04 | `PICCON04.NCP` | 富士 Acros 黑白 |
+| 05 | `PICCON05.NCP` | 日系清新 |
+| 06 | `PICCON06.NCP` | 街头摄影 |
+| 07 | `PICCON07.NCP` | 柯达 Portra 400 |
+| 08 | `PICCON08.NCP` | 宝丽来 600 |
+| 09 | `PICCON09.NCP` | 理光正片 |
+| 10 | `PICCON10.NCP` | 理光负片 |
+| 11 | `PICCON11.NCP` | 理光黑白 |
+| 12 | `PICCON12.NCP` | LOMO 紫调 |
+
+> 注意：尼康相机只识别 `NIKON/CUSTOMPC` 目录下命名为 `PICCONnn.NCP` 的文件。
 
 ## 安装方法
 

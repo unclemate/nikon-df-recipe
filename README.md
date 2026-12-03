@@ -6,18 +6,20 @@ A collection of custom Nikon Picture Controls (.NCP) inspired by classic film si
 
 | # | File | Style |
 |---|------|-------|
-| 01 | `FUJI_CLASSICCHROME_01.NCP` | Fuji Classic Chrome |
-| 02 | `FUJI_ETERNA_02.NCP` | Fuji Eterna (cinematic) |
-| 03 | `FUJI_INSTAX_03.NCP` | Fuji Instax |
-| 04 | `FUJI_ACROS_04.NCP` | Fuji Acros (B&W) |
-| 05 | `JPFRESH_05.NCP` | Japanese fresh / airy style |
-| 06 | `STREET_06.NCP` | Street photography |
-| 07 | `KODAK_PORTRA400_07.NCP` | Kodak Portra 400 |
-| 08 | `POLAROID600_08.NCP` | Polaroid 600 |
-| 09 | `RICOH_POSITIVE_09.NCP` | Ricoh Positive Film |
-| 10 | `RICOH_NEGATIVE_10.NCP` | Ricoh Negative Film |
-| 11 | `RICOH_MONOHC_11.NCP` | Ricoh Monochrome |
-| 12 | `LOMO_PURPLE_12.NCP` | Lomo Purple |
+| 01 | `PICCON01.NCP` | Fuji Classic Chrome |
+| 02 | `PICCON02.NCP` | Fuji Eterna (cinematic) |
+| 03 | `PICCON03.NCP` | Fuji Instax |
+| 04 | `PICCON04.NCP` | Fuji Acros (B&W) |
+| 05 | `PICCON05.NCP` | Japanese fresh / airy style |
+| 06 | `PICCON06.NCP` | Street photography |
+| 07 | `PICCON07.NCP` | Kodak Portra 400 |
+| 08 | `PICCON08.NCP` | Polaroid 600 |
+| 09 | `PICCON09.NCP` | Ricoh Positive Film |
+| 10 | `PICCON10.NCP` | Ricoh Negative Film |
+| 11 | `PICCON11.NCP` | Ricoh Monochrome |
+| 12 | `PICCON12.NCP` | Lomo Purple |
+
+> Note: Nikon cameras only recognize files named `PICCONnn.NCP` in the `NIKON/CUSTOMPC` folder.
 
 ## Installation
 
