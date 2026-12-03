@@ -32,3 +32,7 @@
 详细步骤请参考相机说明书"自定义优化校准（Custom Picture Control）"章节。
 
 英文说明见 [README.md](README.md)。
+
+## 许可证
+
+[MIT](LICENSE)

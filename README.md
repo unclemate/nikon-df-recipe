@@ -33,6 +33,6 @@ For details, refer to your camera manual, section "Custom Picture Control" / "Cu
 
 ## License
 
-See repository for license information.
+[MIT](LICENSE)
 
 中文说明见 [README-zh_CN.md](README-zh_CN.md)。
