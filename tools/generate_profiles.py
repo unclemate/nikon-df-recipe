@@ -54,9 +54,14 @@ SCENE = [
 ]
 RECIPES = FILMS + PERSONAL + SCENE
 
-def gen(idx, name, pts, sharp, sat, hue):
+def gen(idx, name, pts, sharp, sat, hue, mono=False):
     ts = subprocess.run(['date', '+%s%3N'], capture_output=True, text=True).stdout.strip()
-    body = (f"PicCtrlItem=Neutral&reserved02=0&customCurveFlag=1&minInput=0&maxInput=255"
+    # B&W must use PicCtrlItem=Monochrome with sat/hue=0; sending Neutral+127
+    # makes the server emit a 636B variant that some cameras cannot load.
+    pic_item = 'Monochrome' if mono else 'Neutral'
+    if mono:
+        sat, hue = 0, 0
+    body = (f"PicCtrlItem={pic_item}&reserved02=0&customCurveFlag=1&minInput=0&maxInput=255"
             f"&minOutput=0&gamma=1.00&maxOutput=255&sharpening={sharp}&saturation={sat}&hue={hue}"
             f"&selFilterEffects=80&toning=&selToningType=80&fileName={idx:02d}"
             f"&RegistrationName={q(name)}&points={q(pts)}&_http%5Bid%5D=820030")
@@ -65,7 +70,9 @@ def gen(idx, name, pts, sharp, sat, hue):
     r = subprocess.run(['curl', '-s', url, '-H', 'content-type: application/x-www-form-urlencoded',
                         '--data', body, '-o', out, '-w', '%{http_code} %{size_download}'],
                        capture_output=True, text=True)
-    ok = '200' in r.stdout
+    size = os.path.getsize(out) if os.path.exists(out) else 0
+    # server occasionally truncates to 637B; a good file is 638B
+    ok = '200' in r.stdout and size == 638
     print(f"PICCON{idx:02d} {name:20s} {r.stdout} {'OK' if ok else 'FAIL'}")
     return ok
 
@@ -73,7 +80,7 @@ def main():
     os.makedirs(OUT_DIR, exist_ok=True)
     fails = 0
     for i, (name, pts, sharp, sat, hue, mono) in enumerate(RECIPES, 1):
-        if not gen(i, name, pts, sharp, sat, hue):
+        if not gen(i, name, pts, sharp, sat, hue, mono):
             fails += 1
     print(f"total {len(RECIPES)}, fails: {fails}")
     sys.exit(1 if fails else 0)
