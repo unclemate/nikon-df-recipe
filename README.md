@@ -10,26 +10,26 @@ A collection of custom Nikon Picture Controls (.NCP) inspired by classic film si
 
 | # | File | Style | Preview | Suggested WB (K) |
 |---|------|-------|---------|------------------|
-| 01 | `PICCON01.NCP` | Bresson BW (reportage B&W, HC) | ![](previews/PICCON01.jpg) | 5000 |
-| 02 | `PICCON02.NCP` | CineStill 800T (tungsten / night) | ![](previews/PICCON02.jpg) | 3800 |
-| 03 | `PICCON03.NCP` | Fuji Acros (B&W) | ![](previews/PICCON03.jpg) | 5600 |
-| 04 | `PICCON04.NCP` | Fuji Classic Chrome | ![](previews/PICCON04.jpg) | 5200 |
-| 05 | `PICCON05.NCP` | Fuji Eterna (cinematic) | ![](previews/PICCON05.jpg) | 4600 |
-| 06 | `PICCON06.NCP` | Fuji Instax | ![](previews/PICCON06.jpg) | 5500 |
-| 07 | `PICCON07.NCP` | Fuji Pro 400H (pastel / airy) | ![](previews/PICCON07.jpg) | 5600 |
-| 08 | `PICCON08.NCP` | Fuji Superia 400 | ![](previews/PICCON08.jpg) | 5200 |
-| 09 | `PICCON09.NCP` | Fuji Velvia 50 (landscape) | ![](previews/PICCON09.jpg) | 5200 |
-| 10 | `PICCON10.NCP` | Ilford HP5 (reportage B&W) | ![](previews/PICCON10.jpg) | 5000 |
-| 11 | `PICCON11.NCP` | Kodachrome 64 | ![](previews/PICCON11.jpg) | 5500 |
-| 12 | `PICCON12.NCP` | Kodak Ektar 100 | ![](previews/PICCON12.jpg) | 5500 |
-| 13 | `PICCON13.NCP` | Kodak Gold 200 (retro warm) | ![](previews/PICCON13.jpg) | 4800 |
-| 14 | `PICCON14.NCP` | Kodak Portra 400 | ![](previews/PICCON14.jpg) | 5400 |
-| 15 | `PICCON15.NCP` | Lomo Purple | ![](previews/PICCON15.jpg) | 6500 |
-| 16 | `PICCON16.NCP` | Nature by Links (low contrast, airy) | ![](previews/PICCON16.jpg) | 5600 |
-| 17 | `PICCON17.NCP` | Polaroid 600 | ![](previews/PICCON17.jpg) | 6000 |
-| 18 | `PICCON18.NCP` | Ricoh Monochrome (HC) | ![](previews/PICCON18.jpg) | 5000 |
-| 19 | `PICCON19.NCP` | Ricoh Negative Film | ![](previews/PICCON19.jpg) | 5200 |
-| 20 | `PICCON20.NCP` | Ricoh Positive Film | ![](previews/PICCON20.jpg) | 5500 |
+| 01 | `PICCON01.NCP` | CineStill 800T (tungsten / night) | ![](previews/PICCON01.jpg) | 3800 |
+| 02 | `PICCON02.NCP` | Fuji Acros (B&W) | ![](previews/PICCON02.jpg) | 5600 |
+| 03 | `PICCON03.NCP` | Fuji Classic Chrome | ![](previews/PICCON03.jpg) | 5200 |
+| 04 | `PICCON04.NCP` | Fuji Eterna (cinematic) | ![](previews/PICCON04.jpg) | 4600 |
+| 05 | `PICCON05.NCP` | Fuji Instax | ![](previews/PICCON05.jpg) | 5500 |
+| 06 | `PICCON06.NCP` | Fuji Pro 400H (pastel / airy) | ![](previews/PICCON06.jpg) | 5600 |
+| 07 | `PICCON07.NCP` | Fuji Superia 400 | ![](previews/PICCON07.jpg) | 5200 |
+| 08 | `PICCON08.NCP` | Fuji Velvia 50 (landscape) | ![](previews/PICCON08.jpg) | 5200 |
+| 09 | `PICCON09.NCP` | Ilford HP5 (reportage B&W) | ![](previews/PICCON09.jpg) | 5000 |
+| 10 | `PICCON10.NCP` | Kodachrome 64 | ![](previews/PICCON10.jpg) | 5500 |
+| 11 | `PICCON11.NCP` | Kodak Ektar 100 | ![](previews/PICCON11.jpg) | 5500 |
+| 12 | `PICCON12.NCP` | Kodak Gold 200 (retro warm) | ![](previews/PICCON12.jpg) | 4800 |
+| 13 | `PICCON13.NCP` | Kodak Portra 400 | ![](previews/PICCON13.jpg) | 5400 |
+| 14 | `PICCON14.NCP` | Polaroid 600 | ![](previews/PICCON14.jpg) | 6000 |
+| 15 | `PICCON15.NCP` | Ricoh Monochrome (HC) | ![](previews/PICCON15.jpg) | 5000 |
+| 16 | `PICCON16.NCP` | Ricoh Negative Film | ![](previews/PICCON16.jpg) | 5200 |
+| 17 | `PICCON17.NCP` | Ricoh Positive Film | ![](previews/PICCON17.jpg) | 5500 |
+| 18 | `PICCON18.NCP` | Bresson BW (reportage B&W, HC) | ![](previews/PICCON18.jpg) | 5000 |
+| 19 | `PICCON19.NCP` | Nature by Links (low contrast, airy) | ![](previews/PICCON19.jpg) | 5600 |
+| 20 | `PICCON20.NCP` | Lomo Purple | ![](previews/PICCON20.jpg) | 6500 |
 | 21 | `PICCON21.NCP` | Street photography | ![](previews/PICCON21.jpg) | 5000 |
 | 22 | `PICCON22.NCP` | Cross process (X-Pro look) | ![](previews/PICCON22.jpg) | 5200 |
 
