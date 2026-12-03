@@ -10,34 +10,39 @@
 
 | 编号 | 文件 | 风格 | 效果图 | 建议色温 (K) |
 |------|------|------|--------|--------------|
-| 01 | `PICCON01.NCP` | Cinebass（尼康×RED 官方联名，柔和电影感） | ![](previews/PICCON01.jpg) | 5000 |
-| 02 | `PICCON02.NCP` | CineStill 800T（钨光夜景电影感） | ![](previews/PICCON02.jpg) | 3800 |
-| 03 | `PICCON03.NCP` | 富士 Acros 黑白 | ![](previews/PICCON03.jpg) | — |
-| 04 | `PICCON04.NCP` | 富士 Classic Chrome | ![](previews/PICCON04.jpg) | 5200 |
-| 05 | `PICCON05.NCP` | 富士 Eterna（电影感） | ![](previews/PICCON05.jpg) | 4600 |
-| 06 | `PICCON06.NCP` | 富士 Instax 拍立得 | ![](previews/PICCON06.jpg) | 5500 |
-| 07 | `PICCON07.NCP` | 富士 Pro 400H（粉彩清新） | ![](previews/PICCON07.jpg) | 5600 |
-| 08 | `PICCON08.NCP` | 富士 Superia 400 | ![](previews/PICCON08.jpg) | 5200 |
-| 09 | `PICCON09.NCP` | 富士 Velvia 50（风光高饱和） | ![](previews/PICCON09.jpg) | 5200 |
-| 10 | `PICCON10.NCP` | Ilford HP5（报道黑白） | ![](previews/PICCON10.jpg) | — |
-| 11 | `PICCON11.NCP` | Kodachrome 64 | ![](previews/PICCON11.jpg) | 5500 |
-| 12 | `PICCON12.NCP` | 柯达 Ektar 100 | ![](previews/PICCON12.jpg) | 5500 |
-| 13 | `PICCON13.NCP` | 柯达 Gold 200（复古暖黄） | ![](previews/PICCON13.jpg) | 4800 |
-| 14 | `PICCON14.NCP` | 柯达 Portra 400 | ![](previews/PICCON14.jpg) | 5400 |
-| 15 | `PICCON15.NCP` | 宝丽来 600 | ![](previews/PICCON15.jpg) | 6000 |
-| 16 | `PICCON16.NCP` | 理光黑白（高对比） | ![](previews/PICCON16.jpg) | — |
-| 17 | `PICCON17.NCP` | 理光负片 | ![](previews/PICCON17.jpg) | 5200 |
-| 18 | `PICCON18.NCP` | 理光正片 | ![](previews/PICCON18.jpg) | 5500 |
-| 19 | `PICCON19.NCP` | 布列松黑白（报道黑白，高对比） | ![](previews/PICCON19.jpg) | — |
-| 20 | `PICCON20.NCP` | CineM Luizclas（复古电影感） | ![](previews/PICCON20.jpg) | 5200 |
-| 21 | `PICCON21.NCP` | Luna（光影深邃风光，致敬 Luna_Atlantis） | ![](previews/PICCON21.jpg) | 5400 |
-| 22 | `PICCON22.NCP` | Nature by Links（低对比淡雅，致敬尼康云创同名方案） | ![](previews/PICCON22.jpg) | 5600 |
-| 23 | `PICCON23.NCP` | Painterly Light（油画柔光，致敬 D'Ann Boal） | ![](previews/PICCON23.jpg) | 5400 |
-| 24 | `PICCON24.NCP` | Summertime Shine（夏日明快，致敬 Dondre Green） | ![](previews/PICCON24.jpg) | 5400 |
-| 25 | `PICCON25.NCP` | Tim Storm（现代通透，致敬影视飓风） | ![](previews/PICCON25.jpg) | 5400 |
-| 26 | `PICCON26.NCP` | LOMO 紫调 | ![](previews/PICCON26.jpg) | 6500 |
-| 27 | `PICCON27.NCP` | 街头摄影 | ![](previews/PICCON27.jpg) | 5000 |
-| 28 | `PICCON28.NCP` | X-Pro（跨洗风格） | ![](previews/PICCON28.jpg) | 5200 |
+| 01 | `PICCON01.NCP` | 爱克发 APX100（复古德系黑白） | ![](previews/PICCON01.jpg) | — |
+| 02 | `PICCON02.NCP` | Cinebass（尼康×RED 官方联名，柔和电影感） | ![](previews/PICCON02.jpg) | 5000 |
+| 03 | `PICCON03.NCP` | CineStill 800T（钨光夜景电影感） | ![](previews/PICCON03.jpg) | 3800 |
+| 04 | `PICCON04.NCP` | 富士 Acros 黑白 | ![](previews/PICCON04.jpg) | — |
+| 05 | `PICCON05.NCP` | 富士 Classic Chrome | ![](previews/PICCON05.jpg) | 5200 |
+| 06 | `PICCON06.NCP` | 富士 Eterna（电影感） | ![](previews/PICCON06.jpg) | 4600 |
+| 07 | `PICCON07.NCP` | 富士 Instax 拍立得 | ![](previews/PICCON07.jpg) | 5500 |
+| 08 | `PICCON08.NCP` | 富士 Pro 400H（粉彩清新） | ![](previews/PICCON08.jpg) | 5600 |
+| 09 | `PICCON09.NCP` | 富士 Superia 400 | ![](previews/PICCON09.jpg) | 5200 |
+| 10 | `PICCON10.NCP` | 富士 Velvia 50（风光高饱和） | ![](previews/PICCON10.jpg) | 5200 |
+| 11 | `PICCON11.NCP` | Ilford Delta 3200（高感黑白） | ![](previews/PICCON11.jpg) | — |
+| 12 | `PICCON12.NCP` | Ilford HP5（报道黑白） | ![](previews/PICCON12.jpg) | — |
+| 13 | `PICCON13.NCP` | Kodachrome 64 | ![](previews/PICCON13.jpg) | 5500 |
+| 14 | `PICCON14.NCP` | 柯达 Ektar 100 | ![](previews/PICCON14.jpg) | 5500 |
+| 15 | `PICCON15.NCP` | 柯达 Gold 200（复古暖黄） | ![](previews/PICCON15.jpg) | 4800 |
+| 16 | `PICCON16.NCP` | 柯达 Portra 400 | ![](previews/PICCON16.jpg) | 5400 |
+| 17 | `PICCON17.NCP` | 柯达 T-Max 100（细腻黑白） | ![](previews/PICCON17.jpg) | — |
+| 18 | `PICCON18.NCP` | 柯达 Tri-X 400（经典黑白） | ![](previews/PICCON18.jpg) | — |
+| 19 | `PICCON19.NCP` | 乐凯 Shield 400（国产黑白） | ![](previews/PICCON19.jpg) | — |
+| 20 | `PICCON20.NCP` | 宝丽来 600 | ![](previews/PICCON20.jpg) | 6000 |
+| 21 | `PICCON21.NCP` | 理光黑白（高对比） | ![](previews/PICCON21.jpg) | — |
+| 22 | `PICCON22.NCP` | 理光负片 | ![](previews/PICCON22.jpg) | 5200 |
+| 23 | `PICCON23.NCP` | 理光正片 | ![](previews/PICCON23.jpg) | 5500 |
+| 24 | `PICCON24.NCP` | 布列松黑白（报道黑白，高对比） | ![](previews/PICCON24.jpg) | — |
+| 25 | `PICCON25.NCP` | CineM Luizclas（复古电影感） | ![](previews/PICCON25.jpg) | 5200 |
+| 26 | `PICCON26.NCP` | Luna（光影深邃风光，致敬 Luna_Atlantis） | ![](previews/PICCON26.jpg) | 5400 |
+| 27 | `PICCON27.NCP` | Nature by Links（低对比淡雅，致敬尼康云创同名方案） | ![](previews/PICCON27.jpg) | 5600 |
+| 28 | `PICCON28.NCP` | Painterly Light（油画柔光，致敬 D'Ann Boal） | ![](previews/PICCON28.jpg) | 5400 |
+| 29 | `PICCON29.NCP` | Summertime Shine（夏日明快，致敬 Dondre Green） | ![](previews/PICCON29.jpg) | 5400 |
+| 30 | `PICCON30.NCP` | Tim Storm（现代通透，致敬影视飓风） | ![](previews/PICCON30.jpg) | 5400 |
+| 31 | `PICCON31.NCP` | LOMO 紫调 | ![](previews/PICCON31.jpg) | 6500 |
+| 32 | `PICCON32.NCP` | 街头摄影 | ![](previews/PICCON32.jpg) | 5000 |
+| 33 | `PICCON33.NCP` | X-Pro（跨洗风格） | ![](previews/PICCON33.jpg) | 5200 |
 
 配方生成器：[`tools/generate_profiles.py`](tools/generate_profiles.py) —— 脚本内的配方表是唯一参数源，运行即可重新生成全部 `.NCP` 到 `profiles/`。
 
