@@ -8,8 +8,6 @@ A collection of custom Nikon Picture Controls (.NCP) inspired by classic film si
 
 ![Original](previews/source.jpg)
 
-| # | File | Style | Preview | Suggested WB (K) |
-|---|------|-------|---------|------------------|
 | # | File | Style | Suggested ISO | Suggested WB (K) | Preview |
 |---|------|-------|---------------|------------------|---------|
 | 01 | `PICCON01.NCP` | Agfa APX100 (vintage German B&W) | 100–400 | — | ![](previews/PICCON01.jpg) |
