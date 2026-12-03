@@ -4,20 +4,22 @@ A collection of custom Nikon Picture Controls (.NCP) inspired by classic film si
 
 ## Profiles
 
-| # | File | Style |
-|---|------|-------|
-| 01 | `PICCON01.NCP` | Fuji Classic Chrome |
-| 02 | `PICCON02.NCP` | Fuji Eterna (cinematic) |
-| 03 | `PICCON03.NCP` | Fuji Instax |
-| 04 | `PICCON04.NCP` | Fuji Acros (B&W) |
-| 05 | `PICCON05.NCP` | Japanese fresh / airy style |
-| 06 | `PICCON06.NCP` | Street photography |
-| 07 | `PICCON07.NCP` | Kodak Portra 400 |
-| 08 | `PICCON08.NCP` | Polaroid 600 |
-| 09 | `PICCON09.NCP` | Ricoh Positive Film |
-| 10 | `PICCON10.NCP` | Ricoh Negative Film |
-| 11 | `PICCON11.NCP` | Ricoh Monochrome |
-| 12 | `PICCON12.NCP` | Lomo Purple |
+| # | File | Style | Suggested WB (K) |
+|---|------|-------|------------------|
+| 01 | `PICCON01.NCP` | Fuji Classic Chrome | 5200 |
+| 02 | `PICCON02.NCP` | Fuji Eterna (cinematic) | 4600 |
+| 03 | `PICCON03.NCP` | Fuji Instax | 5500 |
+| 04 | `PICCON04.NCP` | Fuji Acros (B&W) | 5600 |
+| 05 | `PICCON05.NCP` | Japanese fresh / airy style | 5800 |
+| 06 | `PICCON06.NCP` | Street photography | 5000 |
+| 07 | `PICCON07.NCP` | Kodak Portra 400 | 5400 |
+| 08 | `PICCON08.NCP` | Polaroid 600 | 6000 |
+| 09 | `PICCON09.NCP` | Ricoh Positive Film | 5500 |
+| 10 | `PICCON10.NCP` | Ricoh Negative Film | 5200 |
+| 11 | `PICCON11.NCP` | Ricoh Monochrome | 5000 |
+| 12 | `PICCON12.NCP` | Lomo Purple | 6500 |
+
+> The WB values are starting points for the camera's custom color-temperature white balance; fine-tune to taste and lighting.
 
 > Note: Nikon cameras only recognize files named `PICCONnn.NCP` in the `NIKON/CUSTOMPC` folder.
 

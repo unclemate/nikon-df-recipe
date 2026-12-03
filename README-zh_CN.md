@@ -4,20 +4,22 @@
 
 ## 配方列表
 
-| 编号 | 文件 | 风格 |
-|------|------|------|
-| 01 | `PICCON01.NCP` | 富士 Classic Chrome |
-| 02 | `PICCON02.NCP` | 富士 Eterna（电影感） |
-| 03 | `PICCON03.NCP` | 富士 Instax 拍立得 |
-| 04 | `PICCON04.NCP` | 富士 Acros 黑白 |
-| 05 | `PICCON05.NCP` | 日系清新 |
-| 06 | `PICCON06.NCP` | 街头摄影 |
-| 07 | `PICCON07.NCP` | 柯达 Portra 400 |
-| 08 | `PICCON08.NCP` | 宝丽来 600 |
-| 09 | `PICCON09.NCP` | 理光正片 |
-| 10 | `PICCON10.NCP` | 理光负片 |
-| 11 | `PICCON11.NCP` | 理光黑白 |
-| 12 | `PICCON12.NCP` | LOMO 紫调 |
+| 编号 | 文件 | 风格 | 建议色温 (K) |
+|------|------|------|--------------|
+| 01 | `PICCON01.NCP` | 富士 Classic Chrome | 5200 |
+| 02 | `PICCON02.NCP` | 富士 Eterna（电影感） | 4600 |
+| 03 | `PICCON03.NCP` | 富士 Instax 拍立得 | 5500 |
+| 04 | `PICCON04.NCP` | 富士 Acros 黑白 | 5600 |
+| 05 | `PICCON05.NCP` | 日系清新 | 5800 |
+| 06 | `PICCON06.NCP` | 街头摄影 | 5000 |
+| 07 | `PICCON07.NCP` | 柯达 Portra 400 | 5400 |
+| 08 | `PICCON08.NCP` | 宝丽来 600 | 6000 |
+| 09 | `PICCON09.NCP` | 理光正片 | 5500 |
+| 10 | `PICCON10.NCP` | 理光负片 | 5200 |
+| 11 | `PICCON11.NCP` | 理光黑白 | 5000 |
+| 12 | `PICCON12.NCP` | LOMO 紫调 | 6500 |
+
+> 色温值为相机自定义白平衡（选择色温）的起始参考，请根据现场光线和个人口味微调。
 
 > 注意：尼康相机只识别 `NIKON/CUSTOMPC` 目录下命名为 `PICCONnn.NCP` 的文件。
 
