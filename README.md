@@ -22,7 +22,7 @@ A collection of custom Nikon Picture Controls (.NCP) inspired by classic film si
 ## Installation
 
 1. Download the `.NCP` files you want.
-2. Copy them to the `NIKON` folder on your memory card root (create `NIKON/CUSTOMPC` if needed):
+2. Copy them to the `/NIKON/CUSTOMPC` folder on your memory card root (create the folder if needed):
    ```
    <SD card root>/NIKON/CUSTOMPC/*.NCP
    ```
